@@ -1,0 +1,24 @@
+management:
+    info:
+        env:
+          enabled: true
+ 
+ 
+info:
+  app:
+    name: Order Service
+    description: Microservice for managing orders
+    version: 1.0.0
+    author: Dhanu Mansetty
+  company:
+    name: Deloitte
+    email: support@deloitte.com
+  build:
+    artifact: order-service
+    group: com.deloitte
+  environment: development
+  features:
+    - REST API for order management
+    - Integration with Product Service
+    - Feign Client support
+    - Spring Cloud LoadBalancer
